@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0a0a0a;
+    color: #fff;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 10%;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #00d2ff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a , .nav-links {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.nav-links a:hover ,.section .nav-links:hover {
+    color: #00d2ff;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+h1 {
+    font-size: 80px;
+    line-height: 1;
+}
+
+.highlight {
+    color: #00d2ff;
+}
+
+p {
+    font-size: 18px;
+    color: #888;
+    margin-top: 20px;
+    max-width: 500px;
+}
+
+/* Skills Section */
+.section {
+    padding: 100px 10%;
+}
+
+.title {
+    font-size: 32px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.skills-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    text-align: center;
+    background: #111;
+    padding: 40px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+.skill-card:hover {
+    background: #161616;
+    transform: translateY(-10px);
+}
+
+.circle-box {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+}
+
+svg {
+    width: 150px;
+    height: 150px;
+    transform: rotate(-90deg);
+}
+
+circle {
+    fill: none;
+    stroke: #222;
+    stroke-width: 10;
+    stroke-linecap: round;
+    transform: translate(5px, 5px);
+}
+
+.progress-html,
+.progress-js {
+    stroke: #00d2ff;
+    stroke-dasharray: 440;
+    stroke-dashoffset: 440;
+    /* Will be animated by JS */
+    transition: 2s ease-out;
+}
+
+.number {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Projects Grid */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #222;
+    transition: 0.4s;
+}
+
+.card:hover {
+    border-color: #00d2ff;
+}
